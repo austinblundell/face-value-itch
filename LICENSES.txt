@@ -1,0 +1,219 @@
+Face Value uses the following third-party work.
+
+==============================================================================
+three.js  (vendor/three, bundled into game.js)   https://threejs.org
+==============================================================================
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+==============================================================================
+Microsoft Rocketbox avatars  (the teller, assets/bank.js)   https://github.com/microsoft/Microsoft-Rocketbox
+==============================================================================
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+Poly Haven  (lamp, loupe, clock, plant, tea set, stationery, wood, velvet and linen
+textures, room light)   https://polyhaven.com   CC0 1.0, no attribution required
+==============================================================================
+
+==============================================================================
+Fonts  (assets/fonts.css; Old Standard and Marcellus only lent shapes to dates and
+marks on coins and are not included as fonts)
+==============================================================================
+Goudy Bookletter 1911: Copyright (c) 2010, Barry Schwartz (crudfactory.com)
+League Gothic: Copyright 2020 The League Gothic Project Authors (https://github.com/theleagueof/league-gothic)
+Libre Franklin: Copyright 2020 The Libre Franklin Project Authors (https://github.com/googlefonts/Libre-Franklin)
+Marcellus: Copyright (c) 2012, Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Names "Marcellus"
+Old Standard TT: Copyright 2011 The Old Standard Project Authors (amkryukov@gmail.com)
+Reenie Beanie: Copyright (c) 2010 Typeco. All rights reserved. Designer James Grieshaber.
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Voice recordings
+Marlene uses prerecorded synthetic speech made with ElevenLabs Voice Design.
+
+Coin imagery
+
+Source photographs were cropped and converted to relief and surface textures.
+The simulation varies wear and, where applicable, dates and mint marks.
+The photo licenses below concern the identified images and adaptations only.
+Coin designs may have separate rights. No endorsement is implied.
+
+Barber dimes and quarters  ·  1914, both sides
+Photographs by Brandon Grossardt. Coin designs by Charles E. Barber.
+Photos and adapted textures (d_barb_o, d_barb_r, q_barb_o, q_barb_r)
+CC BY-SA 3.0 Unported   https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:1914_Barber_Dime_NGC_MS64plus_Obverse.png
+https://commons.wikimedia.org/wiki/File:1914_Barber_Dime_NGC_MS64plus_Reverse.png
+https://commons.wikimedia.org/wiki/File:1914_Barber_Quarter_NGC_AU58_Obverse.png
+https://commons.wikimedia.org/wiki/File:1914_Barber_Quarter_NGC_AU58_Reverse.png
+
+Barber half dollar  ·  1913-D, both sides
+Photographs by Lost Dutchman Rare Coins. Coin design by Charles E. Barber.
+Photos and adapted textures (h_barb_o, h_barb_r)
+CC BY-SA 3.0 United States   https://creativecommons.org/licenses/by-sa/3.0/us/
+https://commons.wikimedia.org/wiki/File:1913-D_Barber_half_obverse.jpg
+https://commons.wikimedia.org/wiki/File:1913-D_Barber_half_reverse.jpg
+
+Kennedy half dollar  ·  1976-S Clad Deep Cameo reverse (h_rev76)
+Image courtesy of Heritage Auctions
+CC BY 4.0   https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/wiki/File:1976-S_50C_Clad_Deep_Cameo_%28rev%29.jpg
+
+Buffalo nickel  ·  Obverse by LoneEagle33
+CC0 1.0   https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Buffalo_nickel_obverse.png
+
+Indian Head cent (1860) and Liberty nickel (1887)  ·  Both sides
+Photographs by Jaclyn Nash, National Numismatic Collection, Smithsonian
+National Museum of American History
+https://commons.wikimedia.org/wiki/File:NNC-US-1860-1C-Indian_Head_Cent_%28wreath_%26_shield%29.jpg
+https://commons.wikimedia.org/wiki/File:NNC-US-1887-5C-Liberty_Nickel_%28cents%29.jpg
+
+Eisenhower dollars  ·  Artwork adapted into reliefs for this simulation
+Obverse and eagle reverse after Windrain's 1971 Eisenhower dollar photograph.
+CC0 1.0    https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:1_dollar_Dwight_D._Eisenhower_1971_silver.png
+Bicentennial reverse after Connormah's US Liberty Bell Eisenhower Dollar.
+CC BY 3.0  https://creativecommons.org/licenses/by/3.0/
+https://commons.wikimedia.org/wiki/File:US_Liberty_Bell_Eisenhower_Dollar.jpg
+The surfaces were converted to game textures. The game supplies dates,
+marks and wear. Specimen and die details are illustrative.
+
+Golden and Native American dollars use the game's own compass on the front.
+Prairie & Main collector notes are fictional. No cash value.
+
+Lincoln Memorial cent and Bicentennial quarter reverses
+United States coin images from the United States Mint.
+https://commons.wikimedia.org/wiki/File:2005_Penny_Rev_Unc_D.png
+https://commons.wikimedia.org/wiki/File:1976_Bicentennial_Quarter_Rev.png
+
+State quarter reverses, 1999–2008
+Quarter-dollar coin images from the United States Mint.
+
+Independent game. No government or third-party endorsement is implied.
+AI tools assisted with programming and dialogue. Speech is prerecorded.
