@@ -4,6 +4,14 @@ Face Value is a coin roll hunting simulation. Order rolls at the bank, crack the
 
 Play on [itch.io](https://austinblundell.itch.io/face-value).
 
+## IN PROGRESS
+
+Realistic coin 3D models
+
+## FUTURE PLANS + IDEAS
+
+Tweak the odds, realistic coin wear, more special Marlene offers.
+
 ## Browser edition
 
 The root `index.html`, `game.js`, `style.css`, `assets/` and `LICENSES.txt` are the playable itch.io 0.1.0 snapshot from December 23, 2026. The original browser project was recovered after that snapshot was committed. This updates the historical availability note in CONTRIBUTING.md. Its contribution requirements remain in effect.
