@@ -1,0 +1,36 @@
+Face Value Source-Available License
+
+Copyright (c) 2026 Austin Blundell. All rights reserved except as
+expressly granted below.
+
+Scope
+This license applies only to original Face Value material in this repository
+for which Austin Blundell has authority to grant these rights (the Project).
+Third-party components and assets are governed by their own terms, not this
+license. See LICENSES.txt and any accompanying notices. No rights in
+third-party material are granted here.
+
+Permission
+You may view, download, run, copy and modify the Project for personal,
+noncommercial use and learning. You may fork this repository on GitHub for
+personal noncommercial experimentation and to propose contributions,
+provided you retain this license and copyright notices.
+
+Restrictions
+Without prior written permission from Austin Blundell, you may not sell,
+commercially use, license or sublicense the Project or derivatives; publish
+an original or modified playable build to an app store, Steam or another
+distribution platform; or publicly distribute the Project or derivatives
+except through the GitHub forks permitted above.
+
+No rights in the Face Value name, logo or other trademarks are granted.
+Do not suggest that a modification is official or endorsed.
+
+Contributions
+Contributions are subject to the separate process in CONTRIBUTING.md.
+Submitting a contribution alone does not transfer copyright.
+
+Disclaimer
+THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. TO THE EXTENT
+PERMITTED BY LAW, THE COPYRIGHT HOLDER IS NOT LIABLE FOR CLAIMS, DAMAGES OR
+OTHER LIABILITY ARISING FROM THE PROJECT OR ITS USE.
